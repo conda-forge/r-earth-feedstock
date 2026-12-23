@@ -3,7 +3,7 @@
 
 package:
   name: r-earth
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 0851043e952762ac50d568ce00073f1bacc8f3be209cb4da8a97673cc2694b77
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
